@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import chatWidget from "../components/chatWidget";
 import "./globals.css";
+import ChatWidget from "../components/chatWidget";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -17,6 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={jakarta.variable}>
       <body className="bg-white font-sans text-slate-900 antialiased">
         {children}
+        <ChatWidget />
       </body>
     </html>
   );
